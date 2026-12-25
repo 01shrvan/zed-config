@@ -98,6 +98,12 @@
     "toolbar": { "breadcrumbs": false }
   },
   "language_servers": ["!scls", "..."],
+  "languages": {
+    "JavaScript": { "language_servers": ["!scls", "!typescript-language-server", "vtsls", "..."] },
+    "TypeScript": { "language_servers": ["!scls", "!typescript-language-server", "vtsls", "..."] },
+    "Vue.js": { "language_servers": ["!scls", "vue-language-server", "vtsls", "..."] },
+    "Zig": { "language_servers": ["!scls", "zls", "..."] }
+  },
   "theme": {
     "mode": "dark",
     "light": "One Light",
