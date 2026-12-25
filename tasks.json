@@ -1,0 +1,8 @@
+[
+  { "label": "dev", "command": "pnpm", "args": ["dev"], "reveal": "no_focus", "save": "all" },
+  { "label": "build", "command": "pnpm", "args": ["build"], "reveal": "no_focus", "save": "all" },
+  { "label": "test", "command": "pnpm", "args": ["test"], "reveal": "no_focus", "save": "all" },
+  { "label": "test this file", "command": "pnpm", "args": ["test", "$ZED_RELATIVE_FILE"], "reveal": "no_focus", "save": "all" },
+  { "label": "typecheck", "command": "pnpm", "args": ["exec", "tsc", "--noEmit"], "reveal": "no_focus", "save": "all" },
+  { "label": "install", "command": "pnpm", "args": ["install"], "reveal": "no_focus" }
+]

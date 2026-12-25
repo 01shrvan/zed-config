@@ -13,7 +13,27 @@ Click the clip to watch the [full quality video](screenshots/demo.mp4).
 ## What is inside
 
 - `settings.json` | editor, panels, git, terminal and agent settings
+- `keymap.json` | shortcuts for the tasks below
+- `tasks.json` | dev, build, test and typecheck, using pnpm
 - `snippets/` | short snippets for JavaScript, TypeScript and TSX
+
+## Shortcuts
+
+Press `Ctrl+K` and wait half a second. A menu shows every key you can press next.
+
+| Keys | What it does |
+|---|---|
+| `Ctrl+K` `D` | Start the dev server |
+| `Ctrl+K` `B` | Build |
+| `Ctrl+K` `X` | Run all tests |
+| `Ctrl+K` `F` | Test the open file |
+| `Ctrl+K` `Y` | Typecheck |
+| `Ctrl+K` `I` | Install packages |
+| `Ctrl+K` `C` | Centre the code |
+| `Ctrl+K` `H` | Hide or show every panel |
+| Hold `Ctrl+Alt` | Show types inside the code |
+
+Errors show at the end of the line. Values in `.env` files are hidden on screen.
 
 ## Use it
 

@@ -97,6 +97,14 @@
     "line_height": "comfortable",
     "toolbar": { "breadcrumbs": false }
   },
+  "diagnostics": {
+    "inline": { "enabled": true, "max_severity": "warning" }
+  },
+  "inlay_hints": {
+    "toggle_on_modifiers_press": { "control": true, "alt": true }
+  },
+  "which_key": { "enabled": true, "delay_ms": 500 },
+  "redact_private_values": true,
   "language_servers": ["!scls", "..."],
   "languages": {
     "JavaScript": { "language_servers": ["!scls", "!typescript-language-server", "vtsls", "..."] },

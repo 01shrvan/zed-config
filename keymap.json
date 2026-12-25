@@ -1,0 +1,15 @@
+[
+  {
+    "context": "Workspace",
+    "bindings": {
+      "ctrl-k d": ["task::Spawn", { "task_name": "dev" }],
+      "ctrl-k b": ["task::Spawn", { "task_name": "build" }],
+      "ctrl-k x": ["task::Spawn", { "task_name": "test" }],
+      "ctrl-k f": ["task::Spawn", { "task_name": "test this file" }],
+      "ctrl-k y": ["task::Spawn", { "task_name": "typecheck" }],
+      "ctrl-k i": ["task::Spawn", { "task_name": "install" }],
+      "ctrl-k c": "workspace::ToggleCenteredLayout",
+      "ctrl-k h": "workspace::ToggleAllDocks"
+    }
+  }
+]
