@@ -2,6 +2,10 @@
 
 My Zed setup on Windows. Dark and quiet, with coloured file icons.
 
+[![The cursor gliding through code, a file opening, code scrolling with the function name pinned, then a split view](screenshots/demo.gif)](screenshots/demo.mp4)
+
+Click the clip to watch the [full quality video](screenshots/demo.mp4).
+
 ![Zed with the file panel, a TypeScript file and the current function name pinned at the top](screenshots/editor.png)
 
 ![Zed with a short TypeScript file open](screenshots/files.png)
