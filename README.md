@@ -2,7 +2,7 @@
 
 My Zed setup on Windows. Dark and quiet, with coloured file icons.
 
-[![The cursor gliding through code, a file opening, code scrolling with the function name pinned, then a split view](screenshots/demo.gif)](screenshots/demo.mp4)
+[![The cursor gliding through code, a file opening, code scrolling with the function name pinned, then a split view](screenshots/zed-demo.gif)](screenshots/zed-demo.mp4)
 
 ## What is inside
 
